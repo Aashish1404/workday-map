@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workday Map | Plan around days off.</title><link rel="stylesheet" href="style.css">
+<main><header><b><i>◆</i> Workday Map</b><small>● &nbsp; Offline ready</small></header>
+<h1>Plan around days off.</h1><p>Count forward or backward in working days and see every date skipped.</p>
+<form id="form"><div class="grid"><label>Start date<input type="date" id="start" required></label><label>Working days (+ or −)<input type="number" id="days" min="-1000" max="1000" required></label>
+<label>Weekly days off<select id="week"><option value="60">Saturday and Sunday</option><option value="0">Sunday only</option><option value="56">Friday and Saturday</option><option value="">None</option></select></label></div>
+<label>Extra days off · YYYY-MM-DD, separated by commas or new lines<textarea rows="2" id="off"></textarea></label>
+<small>Counting starts on the next or previous day. Zero returns the start date.</small>
+<nav><button>Calculate</button><button type="button" id="demo">Try example</button><button type="reset">Clear</button></nav></form>
+<section hidden id="result" aria-live="polite"><h2 id="summary"></h2><div id="details"></div><nav><button id="save">Save text</button><button onclick="window.print()">Print</button></nav></section>
+<footer>Processed on your device &nbsp; / &nbsp; No uploads</footer></main>
+<script src="core.js"></script><script src="app.js"></script></html>
