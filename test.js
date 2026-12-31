@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'), calculate=require('./core.js')
+assert.equal(calculate('2027-01-08',1,'60','2027-01-09').skipped,2)
+assert.equal(calculate('2027-01-11',-1).key,'2027-01-08')
+assert.equal(calculate('2024-02-28',1).key,'2024-02-29')
+assert.equal(calculate('2027-01-09',0).key,'2027-01-09')
+assert.throws(()=>calculate('2025-02-29',1))
+assert.throws(()=>calculate('2026-01-01',1.5))
